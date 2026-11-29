@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-11-29T13:54:45.781Z",
+  "generadoEn": "2026-11-29T14:12:57.882Z",
   "semanaActual": "2026-W48",
   "asesores": [
     {
@@ -574,8 +574,8 @@
       "tieneClave": false,
       "limiteBytes": 524288000,
       "bytesUsados": 44291826,
-      "totalRecursos": 27,
-      "actualizadoEn": "2026-11-29T13:54:37.877Z",
+      "totalRecursos": 28,
+      "actualizadoEn": "2026-11-29T14:12:47.102Z",
       "recursos": [
         {
           "recursoId": "UNI-6D21CD10",
@@ -1070,6 +1070,22 @@
           "subidoEn": "2026-11-29T13:48:24.933Z",
           "unidadId": "UNI-5A819CD0",
           "temaId": "TEM-7057050B",
+          "orden": 3,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-93FD1645",
+          "bovedaId": "BOV-3ADA7464",
+          "tipoRecurso": "ENLACE",
+          "tipoArchivoOEnlace": "Drive",
+          "titulo": "Resto de Libros Secundarios",
+          "descripcion": "",
+          "urlAcceso": "https://drive.google.com/drive/folders/1W6k75CGI0NYxV2ny6u937Dv-lo2mbjXy?usp=drive_link",
+          "driveFileId": "",
+          "tamanoBytes": 0,
+          "subidoEn": "2026-11-29T14:12:47.102Z",
+          "unidadId": "UNI-5A819CD0",
+          "temaId": "TEM-C9CB1150",
           "orden": 3,
           "contenidoTexto": ""
         },
