@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-11-29T13:48:51.191Z",
+  "generadoEn": "2026-11-29T13:54:28.237Z",
   "semanaActual": "2026-W48",
   "asesores": [
     {
@@ -573,9 +573,9 @@
       "accesoPublico": true,
       "tieneClave": false,
       "limiteBytes": 524288000,
-      "bytesUsados": 44056596,
-      "totalRecursos": 26,
-      "actualizadoEn": "2026-11-29T13:48:45.293Z",
+      "bytesUsados": 44291826,
+      "totalRecursos": 27,
+      "actualizadoEn": "2026-11-29T13:54:13.889Z",
       "recursos": [
         {
           "recursoId": "UNI-6D21CD10",
@@ -1198,6 +1198,22 @@
           "subidoEn": "2026-11-26T17:31:48.627Z",
           "unidadId": "UNI-C0C2E6D8",
           "temaId": "TEM-50C5D74D",
+          "orden": 5,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-659C8EA9",
+          "bovedaId": "BOV-3ADA7464",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PNG",
+          "titulo": "Formulario Tema 1 - Integrales Inmediatas",
+          "descripcion": "",
+          "urlAcceso": "https://drive.google.com/file/d/1p1p6byBoefkZtn6fJyPWkPl9QvgGCrpz/view?usp=drivesdk",
+          "driveFileId": "1p1p6byBoefkZtn6fJyPWkPl9QvgGCrpz",
+          "tamanoBytes": 235230,
+          "subidoEn": "2026-11-29T13:54:13.889Z",
+          "unidadId": "UNI-5A819CD0",
+          "temaId": "TEM-7057050B",
           "orden": 5,
           "contenidoTexto": ""
         }
