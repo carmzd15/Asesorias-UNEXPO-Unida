@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-11-29T13:47:30.524Z",
+  "generadoEn": "2026-11-29T13:48:36.233Z",
   "semanaActual": "2026-W48",
   "asesores": [
     {
@@ -573,9 +573,9 @@
       "accesoPublico": true,
       "tieneClave": false,
       "limiteBytes": 524288000,
-      "bytesUsados": 44035753,
-      "totalRecursos": 25,
-      "actualizadoEn": "2026-11-29T13:47:19.788Z",
+      "bytesUsados": 44056596,
+      "totalRecursos": 26,
+      "actualizadoEn": "2026-11-29T13:48:24.933Z",
       "recursos": [
         {
           "recursoId": "UNI-6D21CD10",
@@ -1150,6 +1150,22 @@
           "subidoEn": "2026-11-26T17:39:25.119Z",
           "unidadId": "UNI-5B4BED00",
           "temaId": "TEM-1C04CAC8",
+          "orden": 4,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-93E40CF0",
+          "bovedaId": "BOV-3ADA7464",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PNG",
+          "titulo": "Formulario Tema 1 - Angulos Notables",
+          "descripcion": "",
+          "urlAcceso": "https://drive.google.com/file/d/1WKqZ5GsCFARplemNtgUse5ypvCTme07-/view?usp=drivesdk",
+          "driveFileId": "1WKqZ5GsCFARplemNtgUse5ypvCTme07-",
+          "tamanoBytes": 20843,
+          "subidoEn": "2026-11-29T13:48:24.933Z",
+          "unidadId": "UNI-5A819CD0",
+          "temaId": "TEM-7057050B",
           "orden": 4,
           "contenidoTexto": ""
         },
