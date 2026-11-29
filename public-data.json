@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-11-29T13:54:28.237Z",
+  "generadoEn": "2026-11-29T13:54:45.781Z",
   "semanaActual": "2026-W48",
   "asesores": [
     {
@@ -575,7 +575,7 @@
       "limiteBytes": 524288000,
       "bytesUsados": 44291826,
       "totalRecursos": 27,
-      "actualizadoEn": "2026-11-29T13:54:13.889Z",
+      "actualizadoEn": "2026-11-29T13:54:37.877Z",
       "recursos": [
         {
           "recursoId": "UNI-6D21CD10",
@@ -754,22 +754,6 @@
           "contenidoTexto": ""
         },
         {
-          "recursoId": "REC-981D5134",
-          "bovedaId": "BOV-3ADA7464",
-          "tipoRecurso": "ARCHIVO",
-          "tipoArchivoOEnlace": "JPG",
-          "titulo": "Formulario Tema 1 - Propiedades de la Sumatoria",
-          "descripcion": "",
-          "urlAcceso": "https://drive.google.com/file/d/155X4fILlFYevnNl73zyMXByhMzls_T57/view?usp=drivesdk",
-          "driveFileId": "155X4fILlFYevnNl73zyMXByhMzls_T57",
-          "tamanoBytes": 57191,
-          "subidoEn": "2026-11-26T17:42:09.330Z",
-          "unidadId": "UNI-5A819CD0",
-          "temaId": "TEM-7057050B",
-          "orden": 1,
-          "contenidoTexto": ""
-        },
-        {
           "recursoId": "REC-C0C4ABEB",
           "bovedaId": "BOV-3ADA7464",
           "tipoRecurso": "ENLACE",
@@ -798,6 +782,22 @@
           "subidoEn": "2026-11-26T20:33:04.187Z",
           "unidadId": "UNI-6D21CD10",
           "temaId": "TEM-AD977F1E",
+          "orden": 1,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-659C8EA9",
+          "bovedaId": "BOV-3ADA7464",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PNG",
+          "titulo": "Formulario Tema 1 - Integrales Inmediatas",
+          "descripcion": "",
+          "urlAcceso": "https://drive.google.com/file/d/1p1p6byBoefkZtn6fJyPWkPl9QvgGCrpz/view?usp=drivesdk",
+          "driveFileId": "1p1p6byBoefkZtn6fJyPWkPl9QvgGCrpz",
+          "tamanoBytes": 235230,
+          "subidoEn": "2026-11-29T13:54:13.889Z",
+          "unidadId": "UNI-5A819CD0",
+          "temaId": "TEM-7057050B",
           "orden": 1,
           "contenidoTexto": ""
         },
@@ -914,6 +914,22 @@
           "contenidoTexto": ""
         },
         {
+          "recursoId": "REC-981D5134",
+          "bovedaId": "BOV-3ADA7464",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "JPG",
+          "titulo": "Formulario Tema 1 - Propiedades de la Sumatoria",
+          "descripcion": "",
+          "urlAcceso": "https://drive.google.com/file/d/155X4fILlFYevnNl73zyMXByhMzls_T57/view?usp=drivesdk",
+          "driveFileId": "155X4fILlFYevnNl73zyMXByhMzls_T57",
+          "tamanoBytes": 57191,
+          "subidoEn": "2026-11-26T17:42:09.330Z",
+          "unidadId": "UNI-5A819CD0",
+          "temaId": "TEM-7057050B",
+          "orden": 2,
+          "contenidoTexto": ""
+        },
+        {
           "recursoId": "TEM-AD977F1E",
           "bovedaId": "BOV-3ADA7464",
           "tipoRecurso": "TEMA",
@@ -942,22 +958,6 @@
           "subidoEn": "2026-11-28T15:49:59.110Z",
           "unidadId": "UNI-6D21CD10",
           "temaId": "TEM-AD977F1E",
-          "orden": 2,
-          "contenidoTexto": ""
-        },
-        {
-          "recursoId": "REC-93E40CF0",
-          "bovedaId": "BOV-3ADA7464",
-          "tipoRecurso": "ARCHIVO",
-          "tipoArchivoOEnlace": "PNG",
-          "titulo": "Formulario Tema 1 - Angulos Notables",
-          "descripcion": "",
-          "urlAcceso": "https://drive.google.com/file/d/1WKqZ5GsCFARplemNtgUse5ypvCTme07-/view?usp=drivesdk",
-          "driveFileId": "1WKqZ5GsCFARplemNtgUse5ypvCTme07-",
-          "tamanoBytes": 20843,
-          "subidoEn": "2026-11-29T13:48:24.933Z",
-          "unidadId": "UNI-5A819CD0",
-          "temaId": "TEM-7057050B",
           "orden": 2,
           "contenidoTexto": ""
         },
@@ -1042,22 +1042,6 @@
           "contenidoTexto": ""
         },
         {
-          "recursoId": "REC-F80174A1",
-          "bovedaId": "BOV-3ADA7464",
-          "tipoRecurso": "ARCHIVO",
-          "tipoArchivoOEnlace": "PDF",
-          "titulo": "Formulario - Tema 2",
-          "descripcion": "",
-          "urlAcceso": "https://drive.google.com/file/d/17nH0iDoL6GvHZIRtPsNQiNxmHACgYn2H/view?usp=drivesdk",
-          "driveFileId": "17nH0iDoL6GvHZIRtPsNQiNxmHACgYn2H",
-          "tamanoBytes": 2137835,
-          "subidoEn": "2026-11-26T17:49:21.004Z",
-          "unidadId": "UNI-5A819CD0",
-          "temaId": "TEM-7057050B",
-          "orden": 3,
-          "contenidoTexto": ""
-        },
-        {
           "recursoId": "TEM-E5A44E1B",
           "bovedaId": "BOV-3ADA7464",
           "tipoRecurso": "TEMA",
@@ -1070,6 +1054,22 @@
           "subidoEn": "2026-11-26T17:53:29.802Z",
           "unidadId": "UNI-5A819CD0",
           "temaId": "",
+          "orden": 3,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-93E40CF0",
+          "bovedaId": "BOV-3ADA7464",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PNG",
+          "titulo": "Formulario Tema 1 - Angulos Notables",
+          "descripcion": "",
+          "urlAcceso": "https://drive.google.com/file/d/1WKqZ5GsCFARplemNtgUse5ypvCTme07-/view?usp=drivesdk",
+          "driveFileId": "1WKqZ5GsCFARplemNtgUse5ypvCTme07-",
+          "tamanoBytes": 20843,
+          "subidoEn": "2026-11-29T13:48:24.933Z",
+          "unidadId": "UNI-5A819CD0",
+          "temaId": "TEM-7057050B",
           "orden": 3,
           "contenidoTexto": ""
         },
@@ -1154,16 +1154,16 @@
           "contenidoTexto": ""
         },
         {
-          "recursoId": "REC-D7B1632E",
+          "recursoId": "REC-F80174A1",
           "bovedaId": "BOV-3ADA7464",
           "tipoRecurso": "ARCHIVO",
           "tipoArchivoOEnlace": "PDF",
-          "titulo": "Formulario - Tema 3 (Parte 1)",
+          "titulo": "Formulario - Tema 2",
           "descripcion": "",
-          "urlAcceso": "https://drive.google.com/file/d/18zrIGkZUEAvfeUQnvKe4k61jUjwjNGHg/view?usp=drivesdk",
-          "driveFileId": "18zrIGkZUEAvfeUQnvKe4k61jUjwjNGHg",
-          "tamanoBytes": 412452,
-          "subidoEn": "2026-11-26T18:00:10.610Z",
+          "urlAcceso": "https://drive.google.com/file/d/17nH0iDoL6GvHZIRtPsNQiNxmHACgYn2H/view?usp=drivesdk",
+          "driveFileId": "17nH0iDoL6GvHZIRtPsNQiNxmHACgYn2H",
+          "tamanoBytes": 2137835,
+          "subidoEn": "2026-11-26T17:49:21.004Z",
           "unidadId": "UNI-5A819CD0",
           "temaId": "TEM-7057050B",
           "orden": 4,
@@ -1202,16 +1202,16 @@
           "contenidoTexto": ""
         },
         {
-          "recursoId": "REC-659C8EA9",
+          "recursoId": "REC-D7B1632E",
           "bovedaId": "BOV-3ADA7464",
           "tipoRecurso": "ARCHIVO",
-          "tipoArchivoOEnlace": "PNG",
-          "titulo": "Formulario Tema 1 - Integrales Inmediatas",
+          "tipoArchivoOEnlace": "PDF",
+          "titulo": "Formulario - Tema 3 (Parte 1)",
           "descripcion": "",
-          "urlAcceso": "https://drive.google.com/file/d/1p1p6byBoefkZtn6fJyPWkPl9QvgGCrpz/view?usp=drivesdk",
-          "driveFileId": "1p1p6byBoefkZtn6fJyPWkPl9QvgGCrpz",
-          "tamanoBytes": 235230,
-          "subidoEn": "2026-11-29T13:54:13.889Z",
+          "urlAcceso": "https://drive.google.com/file/d/18zrIGkZUEAvfeUQnvKe4k61jUjwjNGHg/view?usp=drivesdk",
+          "driveFileId": "18zrIGkZUEAvfeUQnvKe4k61jUjwjNGHg",
+          "tamanoBytes": 412452,
+          "subidoEn": "2026-11-26T18:00:10.610Z",
           "unidadId": "UNI-5A819CD0",
           "temaId": "TEM-7057050B",
           "orden": 5,
