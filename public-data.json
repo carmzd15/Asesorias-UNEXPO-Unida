@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-11-30T18:58:56.035Z",
+  "generadoEn": "2026-12-01T00:10:20.673Z",
   "semanaActual": "2026-W49",
   "asesores": [
     {
@@ -573,9 +573,9 @@
       "accesoPublico": true,
       "tieneClave": false,
       "limiteBytes": 524288000,
-      "bytesUsados": 44291826,
-      "totalRecursos": 28,
-      "actualizadoEn": "2026-11-29T14:12:47.102Z",
+      "bytesUsados": 50263155,
+      "totalRecursos": 29,
+      "actualizadoEn": "2026-12-01T00:10:07.559Z",
       "recursos": [
         {
           "recursoId": "UNI-6D21CD10",
@@ -1086,6 +1086,22 @@
           "subidoEn": "2026-11-29T14:12:47.102Z",
           "unidadId": "UNI-5A819CD0",
           "temaId": "TEM-C9CB1150",
+          "orden": 3,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-A5C622C7",
+          "bovedaId": "BOV-3ADA7464",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PDF",
+          "titulo": "Clase de Asesoría - 03",
+          "descripcion": "",
+          "urlAcceso": "https://drive.google.com/file/d/1j7hFgfP2f2a6lA16L-4YGL68nqCCU7AK/view?usp=drivesdk",
+          "driveFileId": "1j7hFgfP2f2a6lA16L-4YGL68nqCCU7AK",
+          "tamanoBytes": 5971329,
+          "subidoEn": "2026-12-01T00:10:07.559Z",
+          "unidadId": "UNI-6D21CD10",
+          "temaId": "TEM-AD977F1E",
           "orden": 3,
           "contenidoTexto": ""
         },
