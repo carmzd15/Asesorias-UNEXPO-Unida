@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-05T15:00:45.765Z",
+  "generadoEn": "2026-12-05T15:01:46.302Z",
   "semanaActual": "2026-W49",
   "asesores": [
     {
@@ -558,9 +558,9 @@
       "accesoPublico": true,
       "tieneClave": false,
       "limiteBytes": 524288000,
-      "bytesUsados": 50263155,
-      "totalRecursos": 29,
-      "actualizadoEn": "2026-12-01T00:10:07.559Z",
+      "bytesUsados": 57086918,
+      "totalRecursos": 30,
+      "actualizadoEn": "2026-12-05T15:01:32.538Z",
       "recursos": [
         {
           "recursoId": "UNI-6D21CD10",
@@ -1183,6 +1183,22 @@
           "subidoEn": "2026-11-26T17:49:21.004Z",
           "unidadId": "UNI-5A819CD0",
           "temaId": "TEM-7057050B",
+          "orden": 4,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-F6A8C46E",
+          "bovedaId": "BOV-3ADA7464",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PDF",
+          "titulo": "Clase de Asesoría - 04",
+          "descripcion": "",
+          "urlAcceso": "https://drive.google.com/file/d/1XamYtW_ZhvfTOnBNEoO3VCXxpf0RBwgp/view?usp=drivesdk",
+          "driveFileId": "1XamYtW_ZhvfTOnBNEoO3VCXxpf0RBwgp",
+          "tamanoBytes": 6823763,
+          "subidoEn": "2026-12-05T15:01:32.538Z",
+          "unidadId": "UNI-6D21CD10",
+          "temaId": "TEM-AD977F1E",
           "orden": 4,
           "contenidoTexto": ""
         },
