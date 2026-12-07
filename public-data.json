@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-07T01:44:31.268Z",
+  "generadoEn": "2026-12-07T01:48:28.607Z",
   "semanaActual": "2026-W49",
   "asesores": [
     {
@@ -67,9 +67,9 @@
       "nombre": "Adrián Vieira",
       "rol": "ASESOR",
       "esAdmin": false,
-      "fotoUrl": "",
-      "descripcion": "",
-      "contacto": "",
+      "fotoUrl": "https://drive.google.com/thumbnail?id=1C6jEfxfhzIwl8PaAwTyIM3aGBs9cxH5B&sz=w600",
+      "descripcion": "Estudiante de Ing. en Sistema de 7 semestre. Tengo bastante conocimientos en electrónica digital.",
+      "contacto": "+584122060846",
       "infoAdicional": ""
     },
     {
