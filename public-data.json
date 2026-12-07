@@ -1,6 +1,6 @@
 {
-  "generadoEn": "2026-12-07T01:48:28.607Z",
-  "semanaActual": "2026-W49",
+  "generadoEn": "2026-12-07T07:26:26.939Z",
+  "semanaActual": "2026-W50",
   "asesores": [
     {
       "asesorId": "ASE-A796C0521F84",
@@ -84,36 +84,6 @@
     }
   ],
   "horarios": [
-    {
-      "id": "HOR-CFEBF814",
-      "semana": "2026-W48",
-      "sede": "Yaguaral",
-      "piso": "Piso 3",
-      "salon": "Salón de Sistemas",
-      "dia": "Jueves",
-      "horaInicio": "09:00",
-      "horaFin": "10:00",
-      "materia": "Sistemas Eléctricos I",
-      "asesorId": "ASE-3C0D71A17962",
-      "nombreAsesor": "Andreina Marquez",
-      "estadoChoque": "OK",
-      "timestamp": "2026-11-23T22:59:45.708Z"
-    },
-    {
-      "id": "HOR-D12FD915",
-      "semana": "2026-W48",
-      "sede": "Yaguaral",
-      "piso": "Piso 3",
-      "salon": "Salón de Sistemas",
-      "dia": "Jueves",
-      "horaInicio": "11:30",
-      "horaFin": "13:30",
-      "materia": "Sistemas Electrónicos I",
-      "asesorId": "ASE-C17C8F6A330D",
-      "nombreAsesor": "Carlos Mendoza",
-      "estadoChoque": "OK",
-      "timestamp": "2026-11-24T13:04:19.366Z"
-    },
     {
       "id": "HOR-B03FC335",
       "semana": "2026-W50",
