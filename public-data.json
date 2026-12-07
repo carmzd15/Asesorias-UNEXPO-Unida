@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-07T00:57:03.589Z",
+  "generadoEn": "2026-12-07T01:22:37.246Z",
   "semanaActual": "2026-W49",
   "asesores": [
     {
@@ -1278,8 +1278,25 @@
       "limiteBytes": 524288000,
       "bytesUsados": 0,
       "totalRecursos": 0,
-      "actualizadoEn": "2026-11-23T12:46:17.266Z",
-      "recursos": []
+      "actualizadoEn": "2026-12-07T01:22:26.538Z",
+      "recursos": [
+        {
+          "recursoId": "UNI-1A294BC7",
+          "bovedaId": "BOV-F97F745D",
+          "tipoRecurso": "UNIDAD",
+          "tipoArchivoOEnlace": "UNIDAD",
+          "titulo": "Tema I - Compuertas Logicas",
+          "descripcion": "",
+          "urlAcceso": "",
+          "driveFileId": "",
+          "tamanoBytes": 0,
+          "subidoEn": "2026-12-07T01:22:26.538Z",
+          "unidadId": "",
+          "temaId": "",
+          "orden": 1,
+          "contenidoTexto": ""
+        }
+      ]
     }
   ]
 }
