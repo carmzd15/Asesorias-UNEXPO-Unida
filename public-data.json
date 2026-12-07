@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-07T01:34:52.199Z",
+  "generadoEn": "2026-12-07T01:44:31.268Z",
   "semanaActual": "2026-W49",
   "asesores": [
     {
@@ -1291,9 +1291,9 @@
       "accesoPublico": true,
       "tieneClave": false,
       "limiteBytes": 524288000,
-      "bytesUsados": 3305922,
-      "totalRecursos": 4,
-      "actualizadoEn": "2026-12-07T01:34:43.047Z",
+      "bytesUsados": 4033890,
+      "totalRecursos": 5,
+      "actualizadoEn": "2026-12-07T01:44:20.187Z",
       "recursos": [
         {
           "recursoId": "UNI-1A294BC7",
@@ -1389,6 +1389,22 @@
           "unidadId": "UNI-1A294BC7",
           "temaId": "TEM-00D2FCDE",
           "orden": 4,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-A589D96F",
+          "bovedaId": "BOV-F97F745D",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PDF",
+          "titulo": "Parciales para practicar",
+          "descripcion": "",
+          "urlAcceso": "https://drive.google.com/file/d/1vafaXBrdq_2vqy148odARRA2TQAH2ZbQ/view?usp=drivesdk",
+          "driveFileId": "1vafaXBrdq_2vqy148odARRA2TQAH2ZbQ",
+          "tamanoBytes": 727968,
+          "subidoEn": "2026-12-07T01:44:20.187Z",
+          "unidadId": "UNI-1A294BC7",
+          "temaId": "TEM-00D2FCDE",
+          "orden": 5,
           "contenidoTexto": ""
         }
       ]
