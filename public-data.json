@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-07T01:25:42.560Z",
+  "generadoEn": "2026-12-07T01:26:33.564Z",
   "semanaActual": "2026-W49",
   "asesores": [
     {
@@ -1291,9 +1291,9 @@
       "accesoPublico": true,
       "tieneClave": false,
       "limiteBytes": 524288000,
-      "bytesUsados": 337993,
-      "totalRecursos": 1,
-      "actualizadoEn": "2026-12-07T01:25:29.531Z",
+      "bytesUsados": 396729,
+      "totalRecursos": 2,
+      "actualizadoEn": "2026-12-07T01:26:17.843Z",
       "recursos": [
         {
           "recursoId": "UNI-1A294BC7",
@@ -1341,6 +1341,22 @@
           "unidadId": "UNI-1A294BC7",
           "temaId": "TEM-00D2FCDE",
           "orden": 1,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-B29B7446",
+          "bovedaId": "BOV-F97F745D",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PDF",
+          "titulo": "Ejercicios para practicar TIPO PARCIAL",
+          "descripcion": "Bueno para los examenes",
+          "urlAcceso": "https://drive.google.com/file/d/1xdjY3UeQASfss5p7UPpGsOp27NLakax2/view?usp=drivesdk",
+          "driveFileId": "1xdjY3UeQASfss5p7UPpGsOp27NLakax2",
+          "tamanoBytes": 58736,
+          "subidoEn": "2026-12-07T01:26:17.843Z",
+          "unidadId": "UNI-1A294BC7",
+          "temaId": "TEM-00D2FCDE",
+          "orden": 2,
           "contenidoTexto": ""
         }
       ]
