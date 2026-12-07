@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-07T01:23:56.937Z",
+  "generadoEn": "2026-12-07T01:24:56.969Z",
   "semanaActual": "2026-W49",
   "asesores": [
     {
@@ -1293,7 +1293,7 @@
       "limiteBytes": 524288000,
       "bytesUsados": 0,
       "totalRecursos": 0,
-      "actualizadoEn": "2026-12-07T01:22:26.538Z",
+      "actualizadoEn": "2026-12-07T01:24:45.665Z",
       "recursos": [
         {
           "recursoId": "UNI-1A294BC7",
@@ -1307,6 +1307,22 @@
           "tamanoBytes": 0,
           "subidoEn": "2026-12-07T01:22:26.538Z",
           "unidadId": "",
+          "temaId": "",
+          "orden": 1,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "TEM-00D2FCDE",
+          "bovedaId": "BOV-F97F745D",
+          "tipoRecurso": "TEMA",
+          "tipoArchivoOEnlace": "TEMA",
+          "titulo": "Ejercicios Compuertas",
+          "descripcion": "",
+          "urlAcceso": "",
+          "driveFileId": "",
+          "tamanoBytes": 0,
+          "subidoEn": "2026-12-07T01:24:45.665Z",
+          "unidadId": "UNI-1A294BC7",
           "temaId": "",
           "orden": 1,
           "contenidoTexto": ""
