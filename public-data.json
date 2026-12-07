@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-07T01:24:56.969Z",
+  "generadoEn": "2026-12-07T01:25:42.560Z",
   "semanaActual": "2026-W49",
   "asesores": [
     {
@@ -1291,9 +1291,9 @@
       "accesoPublico": true,
       "tieneClave": false,
       "limiteBytes": 524288000,
-      "bytesUsados": 0,
-      "totalRecursos": 0,
-      "actualizadoEn": "2026-12-07T01:24:45.665Z",
+      "bytesUsados": 337993,
+      "totalRecursos": 1,
+      "actualizadoEn": "2026-12-07T01:25:29.531Z",
       "recursos": [
         {
           "recursoId": "UNI-1A294BC7",
@@ -1324,6 +1324,22 @@
           "subidoEn": "2026-12-07T01:24:45.665Z",
           "unidadId": "UNI-1A294BC7",
           "temaId": "",
+          "orden": 1,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-8F7A9EE5",
+          "bovedaId": "BOV-F97F745D",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PDF",
+          "titulo": "Guia Electronica Digital Ejercicios Resueltos",
+          "descripcion": "Para aprender",
+          "urlAcceso": "https://drive.google.com/file/d/1540_DVAD3AND828mhSlqnOol8bMYm6VP/view?usp=drivesdk",
+          "driveFileId": "1540_DVAD3AND828mhSlqnOol8bMYm6VP",
+          "tamanoBytes": 337993,
+          "subidoEn": "2026-12-07T01:25:29.531Z",
+          "unidadId": "UNI-1A294BC7",
+          "temaId": "TEM-00D2FCDE",
           "orden": 1,
           "contenidoTexto": ""
         }
