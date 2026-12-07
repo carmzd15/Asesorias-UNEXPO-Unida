@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-07T01:22:37.246Z",
+  "generadoEn": "2026-12-07T01:23:56.937Z",
   "semanaActual": "2026-W49",
   "asesores": [
     {
@@ -128,6 +128,21 @@
       "nombreAsesor": "Carlos Mendoza",
       "estadoChoque": "OK",
       "timestamp": "2026-12-01T23:57:49.353Z"
+    },
+    {
+      "id": "HOR-CD98C121",
+      "semana": "FIJO",
+      "sede": "Yaguaral",
+      "piso": "Piso 3",
+      "salon": "Salón de Sistemas",
+      "dia": "Viernes",
+      "horaInicio": "10:00",
+      "horaFin": "13:00",
+      "materia": "Sistemas Digitales I",
+      "asesorId": "ASE-F7B7467B80BC",
+      "nombreAsesor": "Adrián Vieira",
+      "estadoChoque": "OK",
+      "timestamp": "2026-12-07T01:23:46.319Z"
     }
   ],
   "bovedas": [
