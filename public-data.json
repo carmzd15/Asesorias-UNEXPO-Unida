@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-07T01:26:33.564Z",
+  "generadoEn": "2026-12-07T01:28:34.200Z",
   "semanaActual": "2026-W49",
   "asesores": [
     {
@@ -1291,9 +1291,9 @@
       "accesoPublico": true,
       "tieneClave": false,
       "limiteBytes": 524288000,
-      "bytesUsados": 396729,
-      "totalRecursos": 2,
-      "actualizadoEn": "2026-12-07T01:26:17.843Z",
+      "bytesUsados": 3197870,
+      "totalRecursos": 3,
+      "actualizadoEn": "2026-12-07T01:28:22.113Z",
       "recursos": [
         {
           "recursoId": "UNI-1A294BC7",
@@ -1357,6 +1357,22 @@
           "unidadId": "UNI-1A294BC7",
           "temaId": "TEM-00D2FCDE",
           "orden": 2,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-23FD83EE",
+          "bovedaId": "BOV-F97F745D",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PDF",
+          "titulo": "Problemario recomendado por el prof.",
+          "descripcion": "",
+          "urlAcceso": "https://drive.google.com/file/d/19IVFTcv3Nq09oVCg70kE8iKow9OZlNdv/view?usp=drivesdk",
+          "driveFileId": "19IVFTcv3Nq09oVCg70kE8iKow9OZlNdv",
+          "tamanoBytes": 2801141,
+          "subidoEn": "2026-12-07T01:28:22.113Z",
+          "unidadId": "UNI-1A294BC7",
+          "temaId": "TEM-00D2FCDE",
+          "orden": 3,
           "contenidoTexto": ""
         }
       ]
