@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-23T00:46:29.610Z",
+  "generadoEn": "2026-12-23T02:56:46.383Z",
   "semanaActual": "2026-W52",
   "asesores": [
     {
@@ -1248,7 +1248,7 @@
       "limiteBytes": 524288000,
       "bytesUsados": 4033890,
       "totalRecursos": 5,
-      "actualizadoEn": "2026-12-07T01:44:20.187Z",
+      "actualizadoEn": "2026-12-23T02:56:31.049Z",
       "recursos": [
         {
           "recursoId": "UNI-1A294BC7",
@@ -1311,6 +1311,22 @@
           "subidoEn": "2026-12-07T01:33:44.817Z",
           "unidadId": "UNI-1A294BC7",
           "temaId": "TEM-00D2FCDE",
+          "orden": 2,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "UNI-C531C8A8",
+          "bovedaId": "BOV-F97F745D",
+          "tipoRecurso": "UNIDAD",
+          "tipoArchivoOEnlace": "UNIDAD",
+          "titulo": "Tema II - Sumadores, Comparadores, Multiplexores",
+          "descripcion": "Operaciones lógicas complejas",
+          "urlAcceso": "",
+          "driveFileId": "",
+          "tamanoBytes": 0,
+          "subidoEn": "2026-12-23T02:56:31.049Z",
+          "unidadId": "",
+          "temaId": "",
           "orden": 2,
           "contenidoTexto": ""
         },
