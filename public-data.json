@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-23T03:10:13.616Z",
+  "generadoEn": "2026-12-23T03:11:03.850Z",
   "semanaActual": "2026-W52",
   "asesores": [
     {
@@ -1246,9 +1246,9 @@
       "accesoPublico": true,
       "tieneClave": false,
       "limiteBytes": 524288000,
-      "bytesUsados": 4822550,
-      "totalRecursos": 8,
-      "actualizadoEn": "2026-12-23T03:10:07.334Z",
+      "bytesUsados": 5242964,
+      "totalRecursos": 9,
+      "actualizadoEn": "2026-12-23T03:10:47.177Z",
       "recursos": [
         {
           "recursoId": "UNI-1A294BC7",
@@ -1423,6 +1423,22 @@
           "subidoEn": "2026-12-07T01:28:22.113Z",
           "unidadId": "UNI-1A294BC7",
           "temaId": "TEM-00D2FCDE",
+          "orden": 4,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-AB27A564",
+          "bovedaId": "BOV-F97F745D",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PDF",
+          "titulo": "Multiplexores",
+          "descripcion": "PDF Guia",
+          "urlAcceso": "https://drive.google.com/file/d/19b7rykwuG9WMDFC8CBeLk3SSCRbA2Lo1/view?usp=drivesdk",
+          "driveFileId": "19b7rykwuG9WMDFC8CBeLk3SSCRbA2Lo1",
+          "tamanoBytes": 420414,
+          "subidoEn": "2026-12-23T03:10:47.177Z",
+          "unidadId": "UNI-C531C8A8",
+          "temaId": "TEM-639BA8C5",
           "orden": 4,
           "contenidoTexto": ""
         },
