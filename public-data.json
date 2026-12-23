@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-23T03:01:30.109Z",
+  "generadoEn": "2026-12-23T03:04:57.499Z",
   "semanaActual": "2026-W52",
   "asesores": [
     {
@@ -1246,9 +1246,9 @@
       "accesoPublico": true,
       "tieneClave": false,
       "limiteBytes": 524288000,
-      "bytesUsados": 4161183,
-      "totalRecursos": 6,
-      "actualizadoEn": "2026-12-23T03:01:13.924Z",
+      "bytesUsados": 4216061,
+      "totalRecursos": 7,
+      "actualizadoEn": "2026-12-23T03:04:44.144Z",
       "recursos": [
         {
           "recursoId": "UNI-1A294BC7",
@@ -1359,6 +1359,22 @@
           "subidoEn": "2026-12-23T02:56:31.049Z",
           "unidadId": "",
           "temaId": "",
+          "orden": 2,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-C1EC2D04",
+          "bovedaId": "BOV-F97F745D",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "ZIP",
+          "titulo": "PRACTICA II - ADRIAN VIEIRA - PROTEUS",
+          "descripcion": "Para guia de practica II",
+          "urlAcceso": "https://drive.google.com/file/d/1kXkBNkZuliOiK0f3KI1PdL2E_0VgBkkL/view?usp=drivesdk",
+          "driveFileId": "1kXkBNkZuliOiK0f3KI1PdL2E_0VgBkkL",
+          "tamanoBytes": 54878,
+          "subidoEn": "2026-12-23T03:04:44.144Z",
+          "unidadId": "UNI-C531C8A8",
+          "temaId": "TEM-639BA8C5",
           "orden": 2,
           "contenidoTexto": ""
         },
