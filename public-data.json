@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-23T02:56:46.383Z",
+  "generadoEn": "2026-12-23T02:57:09.558Z",
   "semanaActual": "2026-W52",
   "asesores": [
     {
@@ -1248,7 +1248,7 @@
       "limiteBytes": 524288000,
       "bytesUsados": 4033890,
       "totalRecursos": 5,
-      "actualizadoEn": "2026-12-23T02:56:31.049Z",
+      "actualizadoEn": "2026-12-23T02:56:53.727Z",
       "recursos": [
         {
           "recursoId": "UNI-1A294BC7",
@@ -1295,6 +1295,22 @@
           "subidoEn": "2026-12-07T01:25:29.531Z",
           "unidadId": "UNI-1A294BC7",
           "temaId": "TEM-00D2FCDE",
+          "orden": 1,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "TEM-639BA8C5",
+          "bovedaId": "BOV-F97F745D",
+          "tipoRecurso": "TEMA",
+          "tipoArchivoOEnlace": "TEMA",
+          "titulo": "Práctica II - Ruleta",
+          "descripcion": "",
+          "urlAcceso": "",
+          "driveFileId": "",
+          "tamanoBytes": 0,
+          "subidoEn": "2026-12-23T02:56:53.727Z",
+          "unidadId": "UNI-C531C8A8",
+          "temaId": "",
           "orden": 1,
           "contenidoTexto": ""
         },
