@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-23T03:04:57.499Z",
+  "generadoEn": "2026-12-23T03:08:49.404Z",
   "semanaActual": "2026-W52",
   "asesores": [
     {
@@ -1246,9 +1246,9 @@
       "accesoPublico": true,
       "tieneClave": false,
       "limiteBytes": 524288000,
-      "bytesUsados": 4216061,
-      "totalRecursos": 7,
-      "actualizadoEn": "2026-12-23T03:04:44.144Z",
+      "bytesUsados": 4822550,
+      "totalRecursos": 8,
+      "actualizadoEn": "2026-12-23T03:08:32.778Z",
       "recursos": [
         {
           "recursoId": "UNI-1A294BC7",
@@ -1391,6 +1391,22 @@
           "subidoEn": "2026-12-07T01:26:17.843Z",
           "unidadId": "UNI-1A294BC7",
           "temaId": "TEM-00D2FCDE",
+          "orden": 3,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-AE2EACF4",
+          "bovedaId": "BOV-F97F745D",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PDF",
+          "titulo": "PDF de Implementacion de Multiplexores - Comparadores - Sumadores",
+          "descripcion": "Bastante util para aprender a conectar",
+          "urlAcceso": "https://drive.google.com/file/d/1M-wH7MlJ_dxqCWwXtaQJZYkN_J0HiJM3/view?usp=drivesdk",
+          "driveFileId": "1M-wH7MlJ_dxqCWwXtaQJZYkN_J0HiJM3",
+          "tamanoBytes": 606489,
+          "subidoEn": "2026-12-23T03:08:32.778Z",
+          "unidadId": "UNI-C531C8A8",
+          "temaId": "TEM-639BA8C5",
           "orden": 3,
           "contenidoTexto": ""
         },
