@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-23T02:57:09.558Z",
+  "generadoEn": "2026-12-23T03:01:30.109Z",
   "semanaActual": "2026-W52",
   "asesores": [
     {
@@ -1246,9 +1246,9 @@
       "accesoPublico": true,
       "tieneClave": false,
       "limiteBytes": 524288000,
-      "bytesUsados": 4033890,
-      "totalRecursos": 5,
-      "actualizadoEn": "2026-12-23T02:56:53.727Z",
+      "bytesUsados": 4161183,
+      "totalRecursos": 6,
+      "actualizadoEn": "2026-12-23T03:01:13.924Z",
       "recursos": [
         {
           "recursoId": "UNI-1A294BC7",
@@ -1311,6 +1311,22 @@
           "subidoEn": "2026-12-23T02:56:53.727Z",
           "unidadId": "UNI-C531C8A8",
           "temaId": "",
+          "orden": 1,
+          "contenidoTexto": ""
+        },
+        {
+          "recursoId": "REC-219B4262",
+          "bovedaId": "BOV-F97F745D",
+          "tipoRecurso": "ARCHIVO",
+          "tipoArchivoOEnlace": "PDF",
+          "titulo": "Practica II - Prof. Dewar",
+          "descripcion": "PDF de la practica",
+          "urlAcceso": "https://drive.google.com/file/d/1A2aMWGj4fnJqednvgT_fcr0JkfPsCWH7/view?usp=drivesdk",
+          "driveFileId": "1A2aMWGj4fnJqednvgT_fcr0JkfPsCWH7",
+          "tamanoBytes": 127293,
+          "subidoEn": "2026-12-23T03:01:13.924Z",
+          "unidadId": "UNI-C531C8A8",
+          "temaId": "TEM-639BA8C5",
           "orden": 1,
           "contenidoTexto": ""
         },
